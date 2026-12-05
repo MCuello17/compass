@@ -1,0 +1,47 @@
+# dependencies
+node_modules/
+.pnp
+.pnp.*
+.yarn/*
+
+# builds
+.next/
+out/
+build/
+dist/
+*.tsbuildinfo
+next-env.d.ts
+
+# testing
+coverage/
+playwright-report/
+test-results/
+
+# env files (keep the example)
+.env
+.env*.local
+!.env.example
+
+# supabase local
+supabase/.branches
+supabase/.temp
+
+# vercel
+.vercel
+
+# logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# OS / editors
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Personal notes, samples and the privacy blocklist
+private/
+
+# Local tool settings
+.claude/settings.local.json
